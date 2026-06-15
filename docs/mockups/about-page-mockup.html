@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<title>WADAYA | About — モックアップ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f6f3ee;
+    --bg-2: #ffffff;
+    --bg-3: #efeae1;
+    --ink: #1d1a16;
+    --ink-soft: #5a544c;
+    --muted: #9a9389;
+    --gold: #b8965a;
+    --gold-d: #9c7d44;
+    --line: #e2dccf;
+    --serif: 'Noto Serif JP', 'Cormorant Garamond', serif;
+    --sans: 'Noto Sans JP', sans-serif;
+    --en: 'Cormorant Garamond', serif;
+  }
+  html { -webkit-font-smoothing: antialiased; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.9; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 48px; }
+
+  /* ---------- header ---------- */
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 48px; border-bottom: 1px solid var(--line);
+    position: relative; background: var(--bg);
+  }
+  .logo .en { font-family: var(--en); font-size: 1.35rem; letter-spacing: .22em; font-weight: 500; }
+  .logo .sub { font-size: .5rem; letter-spacing: .42em; color: var(--muted); margin-top: 2px; }
+  nav ul { list-style: none; display: flex; gap: 34px; align-items: center; }
+  nav a { font-family: var(--en); font-size: .92rem; letter-spacing: .14em; color: var(--ink-soft); }
+  nav a.active { color: var(--gold-d); }
+  .nav-ja { display: block; font-family: var(--sans); font-size: .46rem; letter-spacing: .2em; color: var(--muted); text-align: center; margin-top: 3px; }
+  .cta-btn {
+    font-family: var(--en); font-size: .82rem; letter-spacing: .16em;
+    border: 1px solid var(--gold); color: var(--gold-d);
+    padding: 11px 26px; border-radius: 1px;
+  }
+
+  /* ---------- hero ---------- */
+  .hero { position: relative; height: 460px; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .hero img { width: 100%; height: 100%; object-fit: cover; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,8,6,.62), rgba(10,8,6,.18)); }
+  .hero-cap { position: absolute; left: 64px; bottom: 70px; z-index: 2; color: #fff; }
+  .hero-cap .crumb { font-family: var(--en); font-size: .8rem; letter-spacing: .24em; color: rgba(255,255,255,.7); margin-bottom: 20px; }
+  .hero-cap .en-t { font-family: var(--en); font-size: 5.2rem; font-weight: 300; line-height: 1; letter-spacing: .04em; }
+  .hero-cap .ja-t { font-size: .9rem; letter-spacing: .42em; color: rgba(255,255,255,.82); margin-top: 14px; padding-left: 4px; }
+
+  /* ---------- section frame ---------- */
+  section { padding: 110px 0; }
+  .sec-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 56px; }
+  .sec-head .en { font-family: var(--en); font-size: 2.1rem; font-weight: 500; color: var(--ink); letter-spacing: .04em; }
+  .sec-head .bar { flex: 0 0 38px; height: 1px; background: var(--gold); transform: translateY(-6px); }
+  .sec-head .ja { font-size: .72rem; letter-spacing: .26em; color: var(--muted); }
+  .center { text-align: center; }
+  .center .sec-head { flex-direction: column; align-items: center; gap: 10px; }
+  .center .sec-head .bar { width: 38px; transform: none; margin: 8px 0; }
+
+  /* ---------- lead ---------- */
+  .lead { background: var(--bg-3); }
+  .lead .tag { font-family: var(--serif); font-weight: 400; font-size: 2.35rem; line-height: 1.85; letter-spacing: .06em; text-align: center; }
+  .lead .tag b { color: var(--gold-d); font-weight: 500; }
+  .lead p { max-width: 660px; margin: 36px auto 0; text-align: center; font-size: .96rem; font-weight: 300; color: var(--ink-soft); line-height: 2.3; }
+
+  /* ---------- reasons ---------- */
+  .reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .reason { background: var(--bg-2); padding: 48px 40px 54px; }
+  .reason .no { font-family: var(--en); font-size: 2.6rem; color: var(--gold); font-weight: 500; line-height: 1; }
+  .reason h3 { font-family: var(--serif); font-weight: 500; font-size: 1.18rem; line-height: 1.7; margin: 22px 0 18px; letter-spacing: .03em; }
+  .reason p { font-size: .85rem; font-weight: 300; color: var(--ink-soft); line-height: 2.15; }
+
+  /* ---------- story ---------- */
+  .story { background: var(--bg-2); }
+  .acts { display: flex; flex-direction: column; gap: 0; }
+  .act { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 56px 0; border-top: 1px solid var(--line); }
+  .act:first-child { border-top: none; }
+  .act.rev .a-text { order: 2; }
+  .act.rev .a-img { order: 1; }
+  .a-img { position: relative; aspect-ratio: 4/3; overflow: hidden; }
+  .a-img img { width: 100%; height: 100%; object-fit: cover; }
+  .a-text .chap { font-family: var(--en); font-size: .8rem; letter-spacing: .22em; color: var(--gold-d); margin-bottom: 8px; }
+  .a-text h3 { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; letter-spacing: .04em; margin-bottom: 22px; }
+  .a-text .yr { font-family: var(--en); font-size: .9rem; color: var(--muted); letter-spacing: .1em; }
+  .a-text p { font-size: .9rem; font-weight: 300; color: var(--ink-soft); line-height: 2.2; margin-top: 16px; }
+
+  /* ---------- message ---------- */
+  .msg { background: var(--bg-3); }
+  .msg-grid { display: grid; grid-template-columns: 360px 1fr; gap: 72px; align-items: start; }
+  .msg-portrait { position: relative; }
+  .msg-portrait img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+  .msg-portrait .frame { position: absolute; inset: 14px -14px -14px 14px; border: 1px solid var(--gold); z-index: -1; }
+  .msg-body .q { font-family: var(--serif); font-weight: 400; font-size: 1.18rem; line-height: 2.3; letter-spacing: .04em; color: var(--ink); }
+  .msg-body .q span { color: var(--gold-d); }
+  .msg-body p { font-size: .92rem; font-weight: 300; color: var(--ink-soft); line-height: 2.3; margin-top: 24px; }
+  .sign { margin-top: 40px; display: flex; align-items: baseline; gap: 16px; }
+  .sign .role { font-size: .72rem; letter-spacing: .2em; color: var(--muted); }
+  .sign .name { font-family: var(--serif); font-size: 1.3rem; letter-spacing: .12em; }
+
+  /* ---------- stats ---------- */
+  .stats { background: var(--ink); color: #f2efe9; }
+  .stats .sec-head .en { color: #f2efe9; }
+  .stats .sec-head .ja { color: rgba(255,255,255,.5); }
+  .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.08); }
+  .stat { background: var(--ink); padding: 46px 24px; text-align: center; }
+  .stat .num { font-family: var(--en); font-size: 3.4rem; font-weight: 400; color: var(--gold-light, #d4ae78); line-height: 1; }
+  .stat .num b { font-size: 1.4rem; font-weight: 400; }
+  .stat .lab { font-size: .76rem; letter-spacing: .12em; color: rgba(255,255,255,.62); margin-top: 16px; }
+
+  /* ---------- cta ---------- */
+  .cta { position: relative; overflow: hidden; padding: 0; border-top: 1px solid var(--line); }
+  .cta img { width: 100%; height: 380px; object-fit: cover; }
+  .cta .veil { position: absolute; inset: 0; background: rgba(12,10,8,.55); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #fff; }
+  .cta .veil h2 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; letter-spacing: .08em; line-height: 1.7; }
+  .cta .veil .btn { margin-top: 30px; font-family: var(--en); letter-spacing: .18em; font-size: .9rem; border: 1px solid rgba(255,255,255,.8); color: #fff; padding: 14px 40px; }
+
+  /* ---------- footer ---------- */
+  footer { background: var(--bg); border-top: 1px solid var(--line); padding: 64px 0 30px; }
+  .foot-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .foot-brand .en { font-family: var(--en); font-size: 1.5rem; letter-spacing: .2em; }
+  .foot-brand .sub { font-size: .5rem; letter-spacing: .4em; color: var(--muted); margin-top: 4px; }
+  .foot-brand .addr { font-size: .76rem; font-weight: 300; color: var(--ink-soft); margin-top: 22px; line-height: 2; }
+  .foot-cols { display: flex; gap: 64px; }
+  .foot-cols h4 { font-family: var(--en); font-size: .78rem; letter-spacing: .18em; color: var(--gold-d); margin-bottom: 16px; }
+  .foot-cols a { display: block; font-size: .78rem; font-weight: 300; color: var(--ink-soft); margin-bottom: 11px; }
+  .foot-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); }
+  .foot-bottom .cp { font-family: var(--en); font-size: .68rem; letter-spacing: .12em; color: var(--muted); }
+  .badge { font-family: var(--en); font-size: .7rem; letter-spacing: .14em; color: var(--gold-d); border: 1px solid var(--line); border-radius: 999px; padding: 8px 18px; }
+</style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <div class="en">WADAYA</div>
+      <div class="sub">VIDEO PRODUCTION</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Service<span class="nav-ja">事業内容</span></a></li>
+        <li><a href="#">Works<span class="nav-ja">制作実績</span></a></li>
+        <li><a href="#">Studio<span class="nav-ja">スタジオ</span></a></li>
+        <li><a href="#" class="active">About<span class="nav-ja">私たちについて</span></a></li>
+        <li><a href="#">Topics<span class="nav-ja">お知らせ</span></a></li>
+      </ul>
+    </nav>
+    <a class="cta-btn" href="#">Contact</a>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <img src="../../public/images/about.png" alt="About WADAYA" />
+    <div class="hero-cap">
+      <div class="crumb">Home &nbsp;—&nbsp; About</div>
+      <div class="en-t">About</div>
+      <div class="ja-t">私たちについて</div>
+    </div>
+  </div>
+
+  <!-- LEAD -->
+  <section class="lead">
+    <div class="wrap">
+      <p class="tag">つくるその先に、<b>つながりを。</b></p>
+      <p>
+        映像の仕事は、納品した瞬間がゴールのように見えて、本当は始まりです。<br />
+        その映像を見た誰かの心が動き、人とブランドの間に新しいつながりが生まれる。<br />
+        WADAYAは2015年の創業以来、その「先」にあるものを見つめて、映像・写真・デザインをつくってきました。
+      </p>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">Why WADAYA</span><span class="bar"></span><span class="ja">選ばれる理由</span>
+      </div>
+      <div class="reasons">
+        <div class="reason">
+          <div class="no">01</div>
+          <h3>企画から配信まで、<br />ワンストップ。</h3>
+          <p>企画・構成、演出、撮影、編集、イベント・配信まで。すべての工程を自社で担うから、最初の打ち合わせで話した「想い」が、最後の1カットまで薄まらずに届きます。</p>
+        </div>
+        <div class="reason">
+          <div class="no">02</div>
+          <h3>横浜・みなとみらいに、<br />自社LEDスタジオ。</h3>
+          <p>大型LEDウォールを備えた「WADAYA STUDIO — Studio 80」。バーチャルプロダクションから対談・ライブ配信まで、ロケでは難しい表現を、天候に左右されず実現します。</p>
+        </div>
+        <div class="reason">
+          <div class="no">03</div>
+          <h3>「伝わる」を教えてきたから、<br />「伝える」がうまい。</h3>
+          <p>葉加瀬アカデミーでの映像教育やワークショップなど、映像をひらく活動を続けてきました。人に教えるなかで磨かれた「翻訳力」が、専門用語の通じないお客様との制作でも生きています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story">
+    <div class="wrap">
+      <div class="sec-head center" style="align-items:center">
+        <div class="sec-head" style="flex-direction:column;align-items:center;gap:10px;margin:0 auto 0">
+          <span class="en">Our Story</span><span class="bar" style="width:38px;transform:none;margin:6px 0"></span><span class="ja">創業ストーリー</span>
+        </div>
+      </div>
+      <div class="acts">
+        <div class="act">
+          <div class="a-text">
+            <div class="chap">Chapter 01</div>
+            <h3>はじまり</h3>
+            <span class="yr">2015 —</span>
+            <p>映像の現場で経験を積んだ代表が、横浜でWADAYAを立ち上げました。最初は小さな企業VPの仕事から。それでも「納品して終わり」にしない姿勢が、自然と次の仕事を連れてきました。一本ずつ積み重ねた信頼が、いまの礎になっています。</p>
+          </div>
+          <div class="a-img"><img src="../../public/images/works-03.png" alt="" /></div>
+        </div>
+        <div class="act rev">
+          <div class="a-text">
+            <div class="chap">Chapter 02</div>
+            <h3>転機</h3>
+            <span class="yr">Studio 80 開設</span>
+            <p>転機は、自社スタジオ「Studio 80」の開設。大型LEDウォールという大きな投資に踏み切った理由は、流行ではなく「お客様の『これは無理かな』を『できます』に変えたい」という一心でした。新しい道具を手にして、WADAYAの表現は一段広がりました。</p>
+          </div>
+          <div class="a-img"><img src="../../public/images/studio.png" alt="" /></div>
+        </div>
+        <div class="act">
+          <div class="a-text">
+            <div class="chap">Chapter 03</div>
+            <h3>いま、そしてこれから</h3>
+            <span class="yr">10th Anniversary</span>
+            <p>創業から10年。映像は、つくる側だけのものではなくなりました。私たちは制作の傍ら、映像教育やワークショップを通じて「つくる楽しさ」をひらく活動を続けています。つくるその先に、つながりを。この言葉を、これからの10年も真ん中に置いていきます。</p>
+          </div>
+          <div class="a-img"><img src="../../public/images/topics-02.png" alt="" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE -->
+  <section class="msg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="en">Message</span><span class="bar"></span><span class="ja">代表メッセージ</span>
+      </div>
+      <div class="msg-grid">
+        <div class="msg-portrait">
+          <img src="../../public/images/works-02.png" alt="代表" />
+          <div class="frame"></div>
+        </div>
+        <div class="msg-body">
+          <p class="q">映像の仕事は、納品した瞬間がゴールのように見えて、<span>本当は始まりです。</span></p>
+          <p>その映像を見た誰かが心を動かされ、人と人、人とブランドの間に新しいつながりが生まれる。そこまでが、私たちの仕事だと考えています。</p>
+          <p>創業から10年、たくさんの出会いとつくる時間に支えられてきました。審美眼を磨き、クオリティを追求すること。そして、なにより人に寄り添うこと。この原点は、機材や技術がどれだけ新しくなっても変わりません。</p>
+          <p>これからは、映像をもっと身近に。だれもが「創造」と出会える世界へ。その入口に、WADAYAが立てたらうれしく思います。</p>
+          <div class="sign">
+            <span class="role">株式会社WADAYA 代表取締役</span>
+            <span class="name">和田屋 太郎</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="wrap">
+      <div class="sec-head center">
+        <div class="sec-head" style="flex-direction:column;align-items:center;gap:10px;margin:0 auto">
+          <span class="en">By the Numbers</span><span class="bar" style="width:38px;transform:none;margin:6px 0"></span><span class="ja">数字で見るWADAYA</span>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><div class="num">10<b>年</b></div><div class="lab">創業からの歩み</div></div>
+        <div class="stat"><div class="num">6<b>領域</b></div><div class="lab">企画から配信までの対応領域</div></div>
+        <div class="stat"><div class="num">1<b>棟</b></div><div class="lab">自社LEDスタジオ Studio 80</div></div>
+        <div class="stat"><div class="num">∞</div><div class="lab">つくるその先の、つながり</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <img src="../../public/images/contact.png" alt="" />
+    <div class="veil">
+      <h2>映像の力で、想いを結ぶ。</h2>
+      <a class="btn" href="#">Contact &nbsp;—&nbsp; お問い合わせ</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <div class="en">WADAYA</div>
+          <div class="sub">VIDEO PRODUCTION</div>
+          <div class="addr">〒220-0072 神奈川県横浜市西区浅間町<br />TEL 045-620-9603</div>
+        </div>
+        <div class="foot-cols">
+          <div>
+            <h4>Sitemap</h4>
+            <a href="#">Service</a><a href="#">Works</a><a href="#">Studio</a><a href="#">About</a>
+          </div>
+          <div>
+            <h4>Information</h4>
+            <a href="#">Topics</a><a href="#">Contact</a><a href="#">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <div class="cp">© 2026 WADAYA Inc. All rights reserved.</div>
+        <div class="badge">10th ANNIVERSARY — since 2015</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
