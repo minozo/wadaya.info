@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>C案 シグナル</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050505}
+a{color:#fff}a:hover{color:#a99cff}
+</style>
+</helmet>
+<div style="background: #050505; color: #fff; font-family: 'Noto Sans JP', sans-serif; min-height: 100vh; overflow: hidden">
+
+<header style="padding: 20px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em">
+<span style="display: inline-flex; align-items: center; gap: 10px"><span style="width: 8px; height: 8px; background: {{accent}}"></span>Studio 80 — Rec</span>
+<nav aria-label="メイン" style="display: flex; flex-wrap: wrap; gap: 28px">
+<a href="#works" style="text-decoration: none">Works</a>
+<a href="#studio" style="text-decoration: none">Studio</a>
+<a href="#service" style="text-decoration: none">Service</a>
+<a href="#about" style="text-decoration: none">About</a>
+<a href="#contact" style="text-decoration: none; color: {{accent}}">Contact ↗</a>
+</nav>
+</header>
+
+<section style="padding: 0 32px">
+<p style="margin: 0; font-family: 'Anton', sans-serif; font-size: 24vw; line-height: 0.82; letter-spacing: -0.01em; text-align: center">WADAYA</p>
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; margin-top: 24px; align-items: end">
+<h1 style="grid-column: span 5; margin: 0; font-weight: 900; font-size: clamp(36px, 4.4vw, 64px); line-height: 1.2">つくるその先に、<br>つながりを。</h1>
+<div style="grid-column: span 7; position: relative">
+<img src="/_blob/fa41246704f3963b31ee03e9100791d1" alt="暗いスタジオでジンバルを構える撮影スタッフ" style="width: 100%; aspect-ratio: 2.2 / 1; object-fit: cover; display: block; filter: grayscale(1) contrast(1.15)">
+<span style="position: absolute; top: 14px; left: 14px; font-family: 'JetBrains Mono', monospace; font-size: 12px; background: #050505; padding: 6px 10px">REEL_2026.mov  02:30</span>
+<a href="#" aria-label="リールを再生" style="position: absolute; right: 20px; bottom: 20px; width: 72px; height: 72px; border-radius: 50%; background: {{accent}}; display: flex; align-items: center; justify-content: center; color: #050505"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></a>
+</div>
+</div>
+</section>
+
+<div style="margin-top: 72px; border-top: 1px solid #2b2b2b; border-bottom: 1px solid #2b2b2b; padding: 18px 0; white-space: nowrap; font-family: 'Anton', sans-serif; font-size: 40px; letter-spacing: 0.02em; color: #8a8a8a">
+CM <span style="color: {{accent}}">/</span> COMPANY FILM <span style="color: {{accent}}">/</span> MUSIC VIDEO <span style="color: {{accent}}">/</span> LIVE STREAMING <span style="color: {{accent}}">/</span> VIRTUAL PRODUCTION <span style="color: {{accent}}">/</span> RECRUIT FILM <span style="color: {{accent}}">/</span> TV
+</div>
+
+<section id="works" style="padding: 120px 32px 0">
+<div style="display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 16px; margin-bottom: 32px">
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 120px; line-height: 0.9">WORKS<sup style="font-family: 'JetBrains Mono', monospace; font-size: 18px; color: {{accent}}; vertical-align: top; margin-left: 8px">(24)</sup></h2>
+<a href="#" style="font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase">All works →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px">
+<a href="#" style="grid-column: span 7; text-decoration: none"><img src="/_blob/26c5037fe9aaa6a5b2431575a1ebe893" alt="屋上での撮影風景" style="width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block"><span style="display: flex; justify-content: space-between; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9a9a9a"><span>001 — COMPANY FILM</span><span>2026</span></span><span style="display: block; margin-top: 6px; font-weight: 700; font-size: 22px">[作品名] ブランドムービー</span></a>
+<a href="#" style="grid-column: span 5; text-decoration: none; margin-top: 120px"><img src="/_blob/be2e311fd384fd25b507aa0b36e24b84" alt="作品のワンシーン" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"><span style="display: flex; justify-content: space-between; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9a9a9a"><span>002 — MUSIC VIDEO</span><span>2025</span></span><span style="display: block; margin-top: 6px; font-weight: 700; font-size: 22px">[アーティスト名]「[曲名]」</span></a>
+<a href="#" style="grid-column: 2 / span 5; text-decoration: none; margin-top: 32px"><img src="/_blob/dd15545eb80131ed4b84c2741f7846f5" alt="作品のワンシーン" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"><span style="display: flex; justify-content: space-between; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9a9a9a"><span>003 — LIVE STREAMING</span><span>2025</span></span><span style="display: block; margin-top: 6px; font-weight: 700; font-size: 22px">[作品名] 周年イベント配信</span></a>
+<a href="#" style="grid-column: 8 / span 5; text-decoration: none; margin-top: 32px"><img src="/_blob/e01b0dfb864218119a72108d09398fe3" alt="作品のワンシーン" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"><span style="display: flex; justify-content: space-between; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9a9a9a"><span>004 — RECRUIT FILM</span><span>2024</span></span><span style="display: block; margin-top: 6px; font-weight: 700; font-size: 22px">[作品名] 採用動画</span></a>
+</div>
+</section>
+
+<section id="studio" style="margin-top: 160px; background: {{accent}}; color: #050505">
+<div style="padding: 80px 32px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; align-items: center">
+<p style="grid-column: span 5; margin: 0; font-family: 'Anton', sans-serif; font-size: clamp(200px, 28vw, 420px); line-height: 0.8">80</p>
+<div style="grid-column: span 7">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em">WADAYA Studio 80 / Minatomirai, Yokohama</p>
+<h2 style="margin: 16px 0 0; font-weight: 900; font-size: clamp(32px, 3.6vw, 52px); line-height: 1.3">背景はLEDに映す。<br>撮影は、横浜で。</h2>
+<p style="margin: 24px 0 0; max-width: 560px; font-size: 16px; line-height: 1.9; font-weight: 500">大型LEDウォールの前で撮るバーチャルプロダクションに対応。天気と時間帯に左右されず、1日で複数のシーンを撮影できます。スタジオのみの貸し出しもしています。</p>
+<img src="/_blob/879b7825765bbac8ffc7dc2d24639d34" alt="大型LEDウォールのあるStudio 80" style="margin-top: 32px; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; display: block; filter: grayscale(1) contrast(1.2)">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="#" style="background: #050505; color: #fff; text-decoration: none; padding: 16px 26px; font-weight: 700; font-size: 15px">スタジオを予約する</a>
+<a href="#" style="color: #050505; text-decoration: none; padding: 16px 26px; border: 2px solid #050505; font-weight: 700; font-size: 15px">設備・料金</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="service" style="padding: 140px 32px 0">
+<h2 style="margin: 0 0 32px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 120px; line-height: 0.9">SERVICE</h2>
+<ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #2b2b2b">
+<li style="display: grid; grid-template-columns: 120px 1fr 1fr; gap: 16px; padding: 28px 0; border-bottom: 1px solid #2b2b2b; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: {{accent}}">/01</span><span style="font-weight: 900; font-size: 36px">企画・構成</span><span style="font-size: 15px; line-height: 1.8; color: #b5b5b5">目的と予算を伺い、構成案と絵コンテを書きます。</span></li>
+<li style="display: grid; grid-template-columns: 120px 1fr 1fr; gap: 16px; padding: 28px 0; border-bottom: 1px solid #2b2b2b; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: {{accent}}">/02</span><span style="font-weight: 900; font-size: 36px">撮影・演出</span><span style="font-size: 15px; line-height: 1.8; color: #b5b5b5">シネマカメラで、映像と写真を撮影します。</span></li>
+<li style="display: grid; grid-template-columns: 120px 1fr 1fr; gap: 16px; padding: 28px 0; border-bottom: 1px solid #2b2b2b; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: {{accent}}">/03</span><span style="font-weight: 900; font-size: 36px">編集・仕上げ</span><span style="font-size: 15px; line-height: 1.8; color: #b5b5b5">編集、色調整、音の仕上げまで社内で行います。</span></li>
+<li style="display: grid; grid-template-columns: 120px 1fr 1fr; gap: 16px; padding: 28px 0; border-bottom: 1px solid #2b2b2b; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: {{accent}}">/04</span><span style="font-weight: 900; font-size: 36px">イベント・配信</span><span style="font-size: 15px; line-height: 1.8; color: #b5b5b5">複数カメラのライブ配信とイベント収録。</span></li>
+<li style="display: grid; grid-template-columns: 120px 1fr 1fr; gap: 16px; padding: 28px 0; border-bottom: 1px solid #2b2b2b; align-items: baseline"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: {{accent}}">/05</span><span style="font-weight: 900; font-size: 36px">映像教育</span><span style="font-size: 15px; line-height: 1.8; color: #b5b5b5">ワークショップと、社内で動画をつくるための研修。</span></li>
+</ul>
+</section>
+
+<section id="about" style="padding: 140px 32px 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; align-items: start">
+<p style="grid-column: span 3; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; color: #9a9a9a">About<br>Since 2015</p>
+<div style="grid-column: span 9">
+<p style="margin: 0; font-weight: 700; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.55">だれもが「創造」と出会える世界へ。横浜で映像をつくり、映像のつくり方を教えています。</p>
+<a href="#" style="display: inline-block; margin-top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase">About us →</a>
+</div>
+</section>
+
+<section id="contact" style="padding: 160px 32px 0">
+<a href="#" style="display: block; text-decoration: none; border-top: 1px solid #2b2b2b; border-bottom: 1px solid #2b2b2b; padding: 40px 0">
+<span style="display: block; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: {{accent}}">CONTACT / 企画前のご相談から</span>
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 8px"><span style="font-family: 'Anton', sans-serif; font-size: 15vw; line-height: 0.9">LET'S TALK</span><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+</a>
+</section>
+
+<footer style="padding: 40px 32px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9a9a9a">
+<span>WADAYA Inc.　横浜市西区浅間町 [番地・建物名]</span>
+<a href="tel:0456209603" style="text-decoration: none">TEL 045-620-9603</a>
+<span>© 2026</span>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#8b7bff","options":["#8b7bff","#ff5a1f","#3fe0c5","#e8ff4f"]},"$preview":{"width":1440,"height":5400}}'>
+class Component extends DCLogic {
+renderVals() { return { accent: this.props.accent ?? '#8b7bff' }; }
+}
+</script>
+</body>
+</html>
